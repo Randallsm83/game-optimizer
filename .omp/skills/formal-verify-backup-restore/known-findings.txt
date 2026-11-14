@@ -1,0 +1,31 @@
+# Cells of the undo property that the code violates at the sync commit.
+# One cell per line: <cell><TAB><finding>. check.sh reads the first column.
+# The findings F1-F5 are explained in SKILL.md under "Findings in the current code".
+# Remove a line only after its fix is in and check.sh reports the cell as NO LONGER VIOLATED.
+setting/FRL_FPS/not-set	F1
+setting/PRERENDERLIMIT/not-set	F1
+setting/VSYNCMODE/not-set	F1
+setting/VSYNC_TEAR_CONTROL/not-set	F1
+setting/PREFERRED_PSTATE/not-set	F1
+setting/SHADER_DISK_CACHE/not-set	F1
+setting/OGL_THREAD_CONTROL/not-set	F1
+setting/ANISO_MODE_SELECTOR/not-set	F1
+setting/ANISO_MODE_LEVEL/not-set	F1
+setting/QUALITY_ENHANCEMENTS/not-set	F1
+setting/CUDA_FORCE_P2_STATE/not-set	F1
+profile/absent/no-profile-left-behind	F1
+setting/VSYNC_TEAR_CONTROL/tool-value	F2
+setting/VSYNC_TEAR_CONTROL/other-value	F2
+setting/ANISO_MODE_SELECTOR/tool-value	F2
+setting/ANISO_MODE_SELECTOR/other-value	F2
+setting/ANISO_MODE_LEVEL/tool-value	F2
+setting/ANISO_MODE_LEVEL/other-value	F2
+setting/QUALITY_ENHANCEMENTS/tool-value	F2
+setting/QUALITY_ENHANCEMENTS/other-value	F2
+setting/VSYNCMODE/other-value	F3
+setting/PREFERRED_PSTATE/other-value	F3
+setting/SHADER_DISK_CACHE/other-value	F3
+setting/OGL_THREAD_CONTROL/other-value	F3
+setting/CUDA_FORCE_P2_STATE/other-value	F3
+profile/by-exe/no-profile-left-behind	F4
+apps/named/attached-executables-unchanged	F5
